@@ -4,13 +4,11 @@
 ## top 2 falls
 
 
-    
- [falls](10 Most Popular Waterfalls in Karnataka, You Must Visit!)
+  [falls](https://in.video.search.yahoo.com/search/video;_ylt=AwrPhO_QZwFggkEA1gW7HAx.;_ylu=Y29sbwNzZzMEcG9zAzIEdnRpZAMEc2VjA3Nj?p=waterfalls+karnataka&fr=mcafee)
+ 
+https://tse4.mm.bing.net/th?id=OIP.7qFJOtk5H8P-LBpqAx_QcQHaE7&pid=Api&P=0&w=246&h=165
 
-
-[link 1](www.visittnt.com/blog/10-popular-waterfalls.)
-
- ![![https://r.search.yahoo.com/_ylt=AwrwJQ2zYQFgu0wA2ELGHAx.;_ylu=c2VjA2ZwLWF0dHJpYgRzbGsDcnVybA--/RV=2/RE=1610732083/RO=11/RU=http%3a%2f%2fstylesatlife.com%2farticles%2fwaterfalls-karnataka%2f2%2f/RK=2/RS=237WnX6JrI6IYVyjfLhaZ03dZHc-](image 1)* ](image 1 )
+![gokak falls](https://github.com/vishwa3012/Vishwa-2001/blob/main/falls.jfif)
 
 
 |sl.no|waterfalls|date|
